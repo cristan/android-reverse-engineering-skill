@@ -225,7 +225,8 @@ case "$FRAMEWORK" in
   Flutter*)
     echo "  Java decompilation will yield ~no app code. The Dart logic lives in"
     echo "  libapp.so (AOT). Use tools designed for Flutter:"
-    echo "    - reFlutter / Doldrums / blutter (extract Dart class structure)"
+    echo "    - decomplutter / aotopsy / Jadart / flutterdec (decompile it, links in SKILL.md)"
+    echo "    - reFlutter (intercepts traffic, dumps function names and offsets at run time)"
     echo "    - strings/rabin2 on libapp.so for endpoints & string constants"
     ;;
   React*)

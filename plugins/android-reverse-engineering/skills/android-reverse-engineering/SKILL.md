@@ -44,11 +44,20 @@ It prints, in one screen:
 - **Obfuscation level** estimate based on root-level short-named packages.
 - **Notable third-party SDKs** (AppsFlyer, Datadog, Sentry, Firebase, payment SDKs, support/chat SDKs, etc.).
 - **Consolidated native libraries** across the base APK and all splits — XAPK split bundles often place `.so` files in `config.<abi>.apk`, not in `base.apk`.
-- **Recommended next step**, which differs by framework (e.g. for Flutter the script suggests `blutter` / `strings libapp.so` rather than jadx).
+- **Recommended next step**, which differs by framework (e.g. for Flutter the script suggests a Dart decompiler rather than jadx).
 
 If the fingerprint says the app is Flutter / RN / Cordova / Xamarin, **stop**
 and switch to the framework-appropriate tooling. Phases 1–5 below assume a
 native (Java/Kotlin) Android app.
+
+#### Flutter apps
+
+Try any of these tools:
+
+- [decomplutter](https://github.com/cristan/decomplutter) (recommended at the time of writing, as it outputs the most accurate Dart)
+- [aotopsy](https://github.com/BroNils/aotopsy)
+- [Jadart](https://github.com/IR0NBYTE/Jadart)
+- [flutterdec](https://github.com/caverav/flutterdec)
 
 ### Phase 1: Verify and Install Dependencies
 
